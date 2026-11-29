@@ -32,11 +32,18 @@
 <button class="btn" id="letterButton" aria-expanded="false" aria-controls="letter">Open my little letter</button>
 <div class="letter" id="letter">
 <!-- Edit your love letter here. -->
-<p>Hi baby,</p>
-<p>I just wanted to remind you how much I miss you. I miss your hugs, your smile, and being able to reach over and hold your hand. I miss doing absolutely nothing together and somehow having the best time.</p>
-<p>Some days I wish I could just skip all the miles between us and be right there with you. Until then, here is a little piece of my heart to keep with you.</p>
-<p>I can't wait to see you again. I love you so much.</p>
-<p class="sign">Always yours, ♡</p>
+
+<p>Hi my KuchuPuchu, ❤️</p>
+<p>Your world has so many people in it, but sometimes, my world feels so empty without you. I feel so lonely on the days when I don't get to talk to you, and I don't think you realise how much I miss you.</p>
+<p>I miss telling you every little detail about my day, hearing your voice, laughing at silly things with you, and just having you around. Even on the busiest days, there's always a part of me that wishes you were here.</p>
+<p>Sometimes, all I want is to be in your arms and forget about everything else for a little while.</p>
+<p>I wish there weren't so many miles between us. I wish I could just come over and hug you whenever I missed you.</p>
+<p>Until then, here's a little corner of the internet filled with all the love I have for you.</p>
+
+<p>I miss you sooooo much, my Gulab Jamun. ❤️🥺</p>
+
+<p class="sign">Always yours,<br>Your little baby doll ♡</p>
+
 </div>
 </section>
 <section class="card">
@@ -76,7 +83,7 @@ document.addEventListener('click',e=>{if(e.detail>0)burst(e.clientX,e.clientY)})
 const letterButton=document.getElementById('letterButton');
 letterButton.addEventListener('click',()=>{const letter=document.getElementById('letter');const open=letter.classList.toggle('open');letterButton.setAttribute('aria-expanded',String(open));letterButton.textContent=open?'Close my little letter ♡':'Open my little letter';});
 // Change these to your own favourite little things.
-const reasons=['Your hugs that make everything feel okay.','Laughing at the most ridiculous things with you.','The way even ordinary days feel special with you.','Holding your hand and not wanting to let go.','Doing absolutely nothing together.','Getting to see your face instead of a screen.','Just you. All of you.'];
+const reasons=['Your hugs that make everything feel okay.','Laughing at the most ridiculous things with you after being high asf.','The way even ordinary days feel special with you.','Holding your hand and not wanting to let go.','Doing absolutely nothing together.','Getting to see your face instead of a screen.','Just you. All of you.'];
 let reasonIndex=0;document.getElementById('reasonButton').addEventListener('click',()=>{document.getElementById('reason').textContent=reasons[reasonIndex++%reasons.length]});
 document.getElementById('hugButton').addEventListener('click',()=>{document.getElementById('hug').classList.add('show');const r=document.getElementById('hugButton').getBoundingClientRect();burst(r.left+r.width/2,r.top+r.height/2,26)});
 </script>
